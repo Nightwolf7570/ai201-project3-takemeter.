@@ -153,6 +153,10 @@ I used AI assistance in several specific ways:
 2. I used AI assistance to create labeling rules and convert the Apify scrape into the final `takemeter_dataset.csv`. The labels were generated from the project definitions and then inspected through label counts and sample rows.
 3. I used AI assistance for failure analysis by organizing the wrong predictions into a pattern: the fine-tuned model predicted `news` for every test example. I verified this pattern against the confusion matrix and per-class metrics.
 
+## Demo Video
+
+Loom demo: https://www.loom.com/share/897901443d3f49038ddec570a60f4b75
+
 ## Files
 
 | File | Purpose |
